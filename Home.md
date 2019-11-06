@@ -26,7 +26,7 @@ Ziele:
 * Wiki erstellen.
 * Kanban-Board einrichten.
 * Recherche zu Netzwerk Assets.
-* Git Workflow.
+* Git Workflow ausarbeiten.
 * Mit benötigten Technologien auseinandersetzen.
 * Mockup erstellen.
 ## 2.Sprint(29.10.19 - 12.11.19):
