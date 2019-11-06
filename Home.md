@@ -21,7 +21,7 @@ Für das Bearbeiten von Issues wird ausgehend vom Issue ein neuer Branch erstell
 
 
 ## 1.Sprint(15.10.19 - 29.10.19):
-Der erste Sprint verläuft noch ohne Punkte Planung.
+Der erste Sprint verläuft noch ohne Punkteplanung.<br>
 Ziele:
 * Wiki erstellen.
 * Kanban-Board einrichten.
@@ -32,13 +32,13 @@ Ziele:
 ## 2.Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
-Punkte Planung: 3
+Punkteplanung: 3
 
 * Erstellung eines Pflichtenhefts anhand des SWTP GoogleDocs.<br>
-Punkte Planung: 13
+Punkteplanung: 13
 
 * Erstellung eines Domänen Diagramms unter besonderer Beachtung, welche Daten überdas Netzwerk transportiert werden müssen. <br>
-Punkte Planung: 8
+Punkteplanung: 8
 
 * Auseinandersetzen mit den zuverwendenden Netzwerkassets.<br>
 Punkte Planung: 13
