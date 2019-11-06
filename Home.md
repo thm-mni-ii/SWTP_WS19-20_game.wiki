@@ -21,9 +21,16 @@ Für das Bearbeiten von Issues wird ausgehend vom Issue ein neuer Branch erstell
 
 
 ## 1.Sprint(15.10.19 - 29.10.19):
-
+Der erste Sprint verläuft noch ohne Punkte Planung.
+Ziele:
+* Wiki erstellen.
+* Kanban-Board einrichten.
+* Recherche zu Netzwerk Assets.
+* Git Workflow.
+* Mit benötigten Technologien auseinandersetzen.
+* Mockup erstellen.
 ## 2.Sprint(29.10.19 - 12.11.19):
-Ziele des 2. Sprints:
+Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkte Planung: 3
 
