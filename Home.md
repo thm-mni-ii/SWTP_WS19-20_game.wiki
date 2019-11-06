@@ -41,9 +41,9 @@ Punkteplanung: 13
 Punkteplanung: 8
 
 * Auseinandersetzen mit den zuverwendenden Netzwerkassets.<br>
-Punkte Planung: 13
+Punkteplanung: 13
 
 * Datenbankanforderungen definieren.<br>
-Punkte Planung: 8
+Punkteplanung: 8
 
 ## 3.Sprint(12.11.19 - 26-11-19):
