@@ -31,7 +31,8 @@ Ziele:
 * Mockup erstellen.
 Ergebnisse:
 * Mockup: 
-
+![](images/Mockup1.png)
+![](images/Mockup2.png)
 ![](images/Mockup3.png)
 ## 2.Sprint(29.10.19 - 12.11.19):
 Ziele:
