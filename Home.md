@@ -30,7 +30,7 @@ Ziele:
 * Mit benötigten Technologien auseinandersetzen.
 * Mockup erstellen.
 Ergebnisse:
-* Mockup: 
+* Mockup: <br>
 ![](images/Mockup1.png)
 ![](images/Mockup2.png)
 ![](images/Mockup3.png)
