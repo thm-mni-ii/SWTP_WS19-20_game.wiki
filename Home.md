@@ -29,6 +29,10 @@ Ziele:
 * Git Workflow ausarbeiten.
 * Mit benötigten Technologien auseinandersetzen.
 * Mockup erstellen.
+Ergebnisse:
+* Mockup: 
+
+![](images/Mockup3.png)
 ## 2.Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
