@@ -4,22 +4,22 @@
 ## Gliederung
 
 
-1. Zielbestimmung 
+### 1. Zielbestimmung 
 
-    * Musskriterien 
-    * Wunschkriterien 
+ *  ####  Musskriterien 
+ *  ####  Wunschkriterien 
 
-2. Produktanwendungen 
-    * Anwendungsbereich 
-    * Zielgruppen 
-    * Betriebsbedingungen 
-3. Produktübersicht
-    * UML-Diagramm
-4. Technische Produktumgebung
-    * Software 
-    * Hardware 
-5. Produktfunktionen 
-6. Produktleistungen 
+### 2. Produktanwendungen 
+ *  ####  Anwendungsbereich 
+ *  ####  Zielgruppen 
+ *  ####  Betriebsbedingungen 
+### 3. Produktübersicht
+ *  ####  UML-Diagramm
+### 4. Technische Produktumgebung
+ *  ####  Software 
+ *  ####  Hardware 
+### 5. Produktfunktionen 
+### 6. Produktleistungen 
 
 
 
@@ -70,7 +70,7 @@ abgespeichert werden.
 * Spielerdaten sollen am Ende jeder Runde auf dem Server gespeichert werden.
 * Der Score eines Spielers soll zu Beginn jeder Session zurückgesetzt werden.
 
-### Wunschkriterien
+### Wunschkriterien:
 
 #### Animation und Sound:
 * Zu Beginn soll die Karte des Spielers mit der Vorderseite zu ihm gedreht sein.
@@ -113,17 +113,17 @@ abgespeichert werden.
 
 
 
-2. Produktanwendungen 
+## 2. Produktanwendungen: 
 
-Anwendungsbereich 
+### Anwendungsbereich:
 Dieses Spiel soll im Universitätsbereich zum Einsatz kommen im Zusammenhang mit einem Lern-MMO, hierbei sollen sich Studenten online zusammenfinden, um Studienbegleitend das lernen zu vereinfachen.
 
-Zielgruppen
-Die Hauptzielgruppe für diese Anwendung sind Studenten, welche sich hierdurch das Studium vereinfachen sollen.
-Weiterhin sollen auch Dozenten die Anwendung nutzen, um Lehrinhalte den Studenten zur Verfügung zu stellen.
+### Zielgruppen:
+Die Hauptzielgruppe für diese Anwendung sind Studenten, welche sich hierdurch das Studium vereinfachen sollen.<br>
+Weiterhin sollen auch Dozenten die Anwendung nutzen, um Lehrinhalte den Studenten zur Verfügung zu stellen.<br>
 Zunächst wird ein Deutsches Klientel angesprochen, da das UI zunächst nur auf deutsch vorhanden sein wird, dies kann sich mit fortschreitendem Entwicklungsprozess ändern.
 
-Betriebsbedingungen 
+### Betriebsbedingungen: 
 Der User-Client soll aktuell sein um zu spielen. Die Server für das Lern-MMO sollen bis auf Wartungsarbeiten immer funktionsfähig sein.
 
 
@@ -145,7 +145,7 @@ Der User-Client soll aktuell sein um zu spielen. Die Server für das Lern-MMO so
 
 
 
-3. Produktübersicht
+## 3. Produktübersicht:
 
 
 
@@ -172,75 +172,75 @@ Der User-Client soll aktuell sein um zu spielen. Die Server für das Lern-MMO so
 
 
 
-4. Technische Produktumgebung
+## 4. Technische Produktumgebung:
 
-Software
-Als Laufzeit- und Entwicklungsumgebung für das Projekt wird Unity verwendet.
-Die Versionsverwaltung des Projekts erfolgt mit git, sowie git lfs für große Dateien.
-Ein remote Repository wird unter GitHub angelegt.
-Scripts in Unity werden in C# geschrieben, für diese Scripts werden verschiedene Editoren verwendet(z.B. Visual Studio Code).
-Zur Netzwerkkommunikation dient das Client/Server Framework der SWTP Gruppe "SWTP-Framework".
-Für das gleichzeitige Arbeiten an Dokumenten werden Google Docs verwendet.
-Für die Kommunikation des Teams untereinander wird Discord wie auch WhatsApp verwendet.
-Falls Assets in Zukunft noch selbst erstellt werden, können gegebenenfalls noch Tools zur Erstellung dieser hinzukommen.
-Bei den verwendeten Betriebssystemen handelt es sich um Linux und Windows.
-Zur Erstellung des Mockups wird das Tool Balsamiq verwendet.
+### Software:
+* Als Laufzeit- und Entwicklungsumgebung für das Projekt wird Unity verwendet.
+* Die Versionsverwaltung des Projekts erfolgt mit git, sowie git lfs für große Dateien.
+* Ein remote Repository wird unter GitHub angelegt.
+* Scripts in Unity werden in C# geschrieben, für diese Scripts werden verschiedene Editoren verwendet(z.B. Visual Studio Code).
+* Zur Netzwerkkommunikation dient das Client/Server Framework der SWTP Gruppe "SWTP-Framework".
+* Für das gleichzeitige Arbeiten an Dokumenten werden Google Docs verwendet.
+* Für die Kommunikation des Teams untereinander wird Discord wie auch WhatsApp verwendet.
+* Falls Assets in Zukunft noch selbst erstellt werden, können gegebenenfalls noch Tools zur Erstellung dieser hinzukommen.
+* Bei den verwendeten Betriebssystemen handelt es sich um Linux und Windows.
+* Zur Erstellung des Mockups wird das Tool Balsamiq verwendet.
 
-Hardware    
-Client: 
-Internetfähiger Rechner
-Server:
-Internetfähiger Server
-Ausreichend Rechen- und Speicherkapazität
-
-
+### Hardware:    
+#### Client: 
+* Internetfähiger Rechner
+#### Server:
+* Internetfähiger Server
+* Ausreichend Rechen- und Speicherkapazität
 
 
 
 
-5. Produktfunktionen
-
-5.1 Spielprinzip
-
-/F100/ Spielprinzip
-    /F110/ Ein Spiel besteht aus mehreren Runden
-/F120/ In jeder Runde wird eine vom System vorgegebene Frage gestellt, für die jeder Spieler sich eine möglichst plausible aber falsche Antwort ausdenken soll
-/F121/ Die Zeit, die ein Spieler zum Antworten hat, ist zeitlich durch einen Timer begrenzt
-/F122/ Fragen können sich innerhalb eines Spiels nicht wiederholen
-/F123/ Falls ein Spieler gegensätzlich zur Spielidee eine richtige Antwort abgibt, können die anderen Spieler mithilfe einer Abstimmung seine Antwort annullieren 
-/F130/ Zum Ende einer Runde tippt jeder Spieler auf die Antwort, die er für die richtige hält
-/F131/ Die Antworten der Spieler werden in zufälliger Reihenfolge neben der Systemantwort aufgedeckt und sind für alle Spieler zu sehen
-    /F131/ Die Auswahl einer Antwort wird hervorgehoben
-/F140/ Spieler erhalten Punkte, indem sie auf richtige Antworten tippen oder wenn andere Spieler auf ihre Falschantworten tippen
-/F150/ Wer am Ende des Spiels die meisten Punkte hat, gewinnt
-
-5.2 Datenbank
-
-/F200/ Datenbank
-/F210/ Es gibt einen festen Fragenkatalog, der in einzelne “Sets” von Fragen über verschiedene Themen unterteilt ist
-/F211/ Zu jeder Frage ist eine korrekte Antwort abgespeichert
-/F220/ Für jeden Spieler gibt es eine Verknüpfung zu einem Benutzer im System
-
-5.3 Oberfläche
-
-/F300/ Oberfläche
-/F310/ Neben den Spielernamen sind ihre Punkte während des gesamten Spielverlaufs zu sehen
-/F320/ Fragen werden als Text eingeblendet
-/F330/ Antworten werden auf Karten geschrieben und dargestellt
-/F340/ Die verbleibende Zeit zum Verfassen einer Antwort wird eingeblendet
-/F350/ Es gibt einen passenden Hintergrund für den Spielverlauf, wie in etwa (aber nicht unbedingt) ein Bartisch
 
 
+## 5. Produktfunktionen:
 
-6. Produktleistungen
+### 5.1 Spielprinzip:
 
-/L10/ Es werden angemessene Assets verwendet, um ein angenehmes Visuelles Erlebnis zu bieten
+* <b>/F100/</b> Spielprinzip
+* <b>/F110/</b> Ein Spiel besteht aus mehreren Runden
+* <b>/F120/</b> In jeder Runde wird eine vom System vorgegebene Frage gestellt, für die jeder Spieler sich eine möglichst plausible aber falsche Antwort ausdenken soll
+* **/F121/** Die Zeit, die ein Spieler zum Antworten hat, ist zeitlich durch einen Timer begrenzt
+* **/F122/** Fragen können sich innerhalb eines Spiels nicht wiederholen
+* **/F123/** Falls ein Spieler gegensätzlich zur Spielidee eine richtige Antwort abgibt, können die anderen Spieler mithilfe einer Abstimmung seine Antwort annullieren 
+* **/F130/** Zum Ende einer Runde tippt jeder Spieler auf die Antwort, die er für die richtige hält
+* **/F131/** Die Antworten der Spieler werden in zufälliger Reihenfolge neben der Systemantwort aufgedeckt und sind für alle Spieler zu sehen
+* **/F131/** Die Auswahl einer Antwort wird hervorgehoben
+* **/F140/** Spieler erhalten Punkte, indem sie auf richtige Antworten tippen oder wenn andere Spieler auf ihre Falschantworten tippen
+* **/F150/** Wer am Ende des Spiels die meisten Punkte hat, gewinnt
 
-/L20/ Die Reaktionszeiten auf Benutzereingaben dürfen stets bei maximal 500 ms liegen.
+### 5.2 Datenbank:
 
-/L30/ Um die Häufigkeit von Rechtschreibfehlern bei Spielerantworten zu reduzieren, werden diese stets in Großbuchstaben konvertiert
-/L31/ Es wird eine Schriftart verwendet, die trotz der Großbuchstaben angenehm anzusehen ist
+* **/F200/** Datenbank
+* **/F210/** Es gibt einen festen Fragenkatalog, der in einzelne “Sets” von Fragen über verschiedene Themen unterteilt ist
+* **/F211/** Zu jeder Frage ist eine korrekte Antwort abgespeichert
+* **/F220/** Für jeden Spieler gibt es eine Verknüpfung zu einem Benutzer im System
 
-/L40/ Es kommt im Falle einer wahrheitsgetreuen Spielerantwort nicht zu Punktverlusten bei Spielern, die auf diese getippt haben
+### 5.3 Oberfläche:
+
+* **/F300/** Oberfläche
+* **/F310/** Neben den Spielernamen sind ihre Punkte während des gesamten Spielverlaufs zu sehen
+* **/F320/** Fragen werden als Text eingeblendet
+* **/F330/** Antworten werden auf Karten geschrieben und dargestellt
+* **/F340/** Die verbleibende Zeit zum Verfassen einer Antwort wird eingeblendet
+* **/F350/** Es gibt einen passenden Hintergrund für den Spielverlauf, wie in etwa (aber nicht unbedingt) ein Bartisch
+
+
+
+### 6. Produktleistungen:
+
+* **/L10/** Es werden angemessene Assets verwendet, um ein angenehmes Visuelles Erlebnis zu bieten
+
+* **/L20/** Die Reaktionszeiten auf Benutzereingaben dürfen stets bei maximal 500 ms liegen.
+
+* **/L30/** Um die Häufigkeit von Rechtschreibfehlern bei Spielerantworten zu reduzieren, werden diese stets in Großbuchstaben konvertiert
+* **/L31/** Es wird eine Schriftart verwendet, die trotz der Großbuchstaben angenehm anzusehen ist
+
+* **/L40/** Es kommt im Falle einer wahrheitsgetreuen Spielerantwort nicht zu Punktverlusten bei Spielern, die auf diese getippt haben
 
 
