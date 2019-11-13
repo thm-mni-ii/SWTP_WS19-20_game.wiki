@@ -18,15 +18,6 @@ Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkteplanung: 3
 
-## 3.Sprint(12.11.19 - 26-11-19):
-
-* Erstellung des HUD für das Spiel: Dieses beinhaltet unteranderem den Score der Spieler, einen Timer, die gestellte Frage und die Spielernamen.<br>
-Punkteplanung: 8
-
-* Erstellung des Graphical User Interfaces: Dieses soll ein Menü, die Texteingabe, das Spielfeld bzw. den Tisch und die Karten beinhalten. <br> Punkteplanung: 13
-
-* Umsetzen des UML Domänen Diagramms: Erstellen der grundlegenden Skripte aus Basis des zuvorgefertigten Domänen Diagramms.<br>Punkteplanung: 20
-
 * Erstellung eines Pflichtenhefts anhand des SWTP GoogleDocs.<br>
 Punkteplanung: 13
 
@@ -38,3 +29,13 @@ Punkteplanung: 13
 
 * Datenbankanforderungen definieren.<br>
 Punkteplanung: 8
+
+## 3.Sprint(12.11.19 - 26-11-19):
+
+* Erstellung des HUD für das Spiel: Dieses beinhaltet unteranderem den Score der Spieler, einen Timer, die gestellte Frage und die Spielernamen.<br>
+Punkteplanung: 8
+
+* Erstellung des Graphical User Interfaces: Dieses soll ein Menü, die Texteingabe, das Spielfeld bzw. den Tisch und die Karten beinhalten. <br> Punkteplanung: 13
+
+* Umsetzen des UML Domänen Diagramms: Erstellen der grundlegenden Skripte aus Basis des zuvorgefertigten Domänen Diagramms.<br>Punkteplanung: 20
+
