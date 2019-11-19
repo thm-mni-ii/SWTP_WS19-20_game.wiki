@@ -1,4 +1,4 @@
-## Table of Contens:
+## Table of Contents:
 * ### Home
 * ### [[Sprints|Sprints]]
 * ### [[Pflichtenheft|Pflichtenheft]]
