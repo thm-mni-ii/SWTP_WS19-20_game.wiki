@@ -13,6 +13,11 @@ Ergebnisse:
 ![](images/Mockup2.png)
 ![](images/Mockup3.png)
 
+
+* Recherche zu Netzwerk Assets:<br>
+Unter Absprache mit dem Framework Team wird Mirror als Netzwerk Asset verwendet.
+Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.
+Mirror die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
 ## 2.Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
