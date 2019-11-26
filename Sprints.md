@@ -1,4 +1,4 @@
-## 1.Sprint(15.10.19 - 29.10.19):
+## 1. Sprint(15.10.19 - 29.10.19):
 Der erste Sprint verläuft noch ohne Punkteplanung.<br>
 Ziele:
 * Wiki erstellen.
@@ -18,7 +18,7 @@ Ziele:
 Unter Absprache mit dem Framework Team wird Mirror als Netzwerk Asset verwendet.
 Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.
 Mirror die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
-## 2.Sprint(29.10.19 - 12.11.19):
+## 2. Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkteplanung: 3
@@ -39,7 +39,7 @@ Punkteplanung: 8
 ### Ergebnisse:
 * [Pflichtenheft & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Pflichtenheft)
 * Datenbankanforderungen: Die ersten Anforderungen an die Datenbank halten sich recht überschaubar.<br> Es werden Fragensätze im JSON Format benötigt. Weiterhin wird ein Player Objekt benötigt, welches eine Umsetzung des Players aus dem UML Diagramm des Pflichtenheftes darstellt.
-## 3.Sprint(12.11.19 - 26-11-19):
+## 3. Sprint(12.11.19 - 26.11.19):
 
 * Erstellung des HUD für das Spiel: Dieses beinhaltet unteranderem den Score der Spieler, einen Timer, die gestellte Frage und die Spielernamen.<br>
 Punkteplanung: 8
@@ -56,4 +56,10 @@ Punkteplanung: 8
   * Card-Klasse:  Der Klasse wurden die im URL Diagramm vorgegebenen Felder zugewiesen. Weiterhin wurden Getter/Setter, eine Methode zum hinzufügen von playerGuesses und Methoden zum serialisieren/deserializieren von Karten hinzugefügt.
   * QuestionSet-Klasse: Der Klasse wurden die im URL Diagramm vorgegebenen Felder zugewiesen. Weiterhin wurden Getter/Setter, eine Methode zum Mischen der Karten innerhalb des Sets, eine Methode zum löschen einer Karte aus dem Set und Methoden zum serialisieren/deserializieren von Karten hinzugefügt. 
   * Anmerkungen: Die Methoden zum Serialiseren/Deserialisieren sind noch nicht endgültig. Diese verwenden momentan noch einen genauen Pfad zu einer JSON Datei. Später solle diese in Verbindung mit Mirror genutzt werden.
+## 4. Sprint(26.11.19 - 10.12.19):
+* Erstellung eines Gamemanagers: Dieser ist unter anderem verantwortlich für den Start des Spiels.<br>
+Punkteplanung: 20
+* Erstellung des Playermanagers: Der Playermanager ist unteranderem für die Spielerverwaltung zuständig.<br>
+Punkteplanung: 13
+* Präsentation: Die Präsentation soll in der Woche vom 09 bis zum 15.12.19 stattfinden ( für die Präsentation ist aufgrund des von der Gruppe selbst zudefinierenden Umfangs nicht in der Punkteplanung mit inbegriffen).
 
