@@ -19,17 +19,17 @@ Unter Absprache mit dem Framework Team wird Mirror als Netzwerk Asset verwendet.
 Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.
 Mirror die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
 * Git-Workflow:<br>
-  1. Repository geclonen:<br>
+  1.Repository geclonen:<br>
   ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```
-  2. Nach updates suchen:<br>
-  ```git pull```
-  3. Issue-Branch erstellen und auf diesen wechseln:<br>
-  ```git checkout -b issue-branch```
-  4. Auf Issue-Branch veränderungen adden, commiten und pushen:<br>
+  2.Nach updates suchen:<br>
+  ```git pull```<br>
+  3.Issue-Branch erstellen und auf diesen wechseln:<br>
+  ```git checkout -b issue-branch```<br>
+  4.Auf Issue-Branch veränderungen adden, commiten und pushen:<br>
   ```git add *```<br>
   ```git commit -m "small changes"```<br>
   ```git push```<br>
-  5. pull request zum Master Branch im Browser erstellen
+  5.pull request zum Master Branch im Browser erstellen
 ## 2. Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
