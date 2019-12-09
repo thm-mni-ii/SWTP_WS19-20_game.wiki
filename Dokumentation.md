@@ -1,1 +1,1 @@
-Lorem Ipsum
+Unter folgendem [Link](https://swtp-game-doc.herokuapp.com/index.html) ist unsere Dokumentation zu finden.<br>Diese wurde mit Doxygen erstellt und wird regelmäßig aktuallisiert.
