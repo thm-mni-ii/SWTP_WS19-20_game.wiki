@@ -16,8 +16,8 @@ Ziele:
 
 * Recherche zu Netzwerk Assets:<br>
 Unter Absprache mit dem Framework Team wird Mirror als Netzwerk Asset verwendet.
-Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.
-Mirror die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
+Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.<br>
+Mirror: Die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
 * Git-Workflow:<br>
   1.Repository geclonen:<br>
   ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```
