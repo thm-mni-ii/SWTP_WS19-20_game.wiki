@@ -1,1 +1,1 @@
-Unter folgendem [Link](https://swtp-game-doc.herokuapp.com/index.html) ist unsere Dokumentation zu finden.<br>Diese wurde mit Doxygen erstellt und wird regelmäßig aktuallisiert.
+Unter [Github Pages](https://thm-mni-ii.github.io/SWTP_WS19-20_game/) ist unsere Dokumentation zu finden.<br>Diese wurde mit Doxygen erstellt und wird regelmäßig aktuallisiert.
