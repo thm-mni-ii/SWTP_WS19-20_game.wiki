@@ -35,7 +35,7 @@ Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkteplanung: 3
 
-* Erstellung eines Pflichtenhefts anhand des SWTP GoogleDocs.<br>
+* Erstellung eines Sprint Backlogs anhand des SWTP GoogleDocs.<br>
 Punkteplanung: 13
 
 * Erstellung eines Domänen Diagramms unter besonderer Beachtung, welche Daten überdas Netzwerk transportiert werden müssen. <br>
@@ -49,7 +49,7 @@ Punkteplanung: 8
 
 
 ### Ergebnisse:
-* [Pflichtenheft & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Pflichtenheft)
+* [Sprint Backlog & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Sprint-Backlog)
 * Datenbankanforderungen: Die ersten Anforderungen an die Datenbank halten sich recht überschaubar.<br> Es werden Fragensätze im JSON Format benötigt. Weiterhin wird ein Player Objekt benötigt, welches eine Umsetzung des Players aus dem UML Diagramm des Pflichtenheftes darstellt.
 ## 3. Sprint(12.11.19 - 26.11.19):
 
