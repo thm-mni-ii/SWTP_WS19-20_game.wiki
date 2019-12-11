@@ -126,4 +126,4 @@ Ergebnisse:<br>Die Funktionen f체r den GameManager und PlayerManager wurden zun�
 
 Beim zusammenf체gen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalit채t anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden m체ssen, kam es zu einigen Problemen. Hier w채re es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
 
-
+* [Zwischenpr채sentation](https://docs.google.com/presentation/d/1pGhjZJW-y-MQhlmrTfamYtZpv3WuyLLJ_nhY4RScxP0/edit#slide=id.p)
