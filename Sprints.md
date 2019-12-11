@@ -76,7 +76,8 @@ Punkteplanung: 13
 * Präsentation: Die Präsentation soll in der Woche vom 09 bis zum 15.12.19 stattfinden ( für die Präsentation ist aufgrund des von der Gruppe selbst zudefinierenden Umfangs nicht in der Punkteplanung mit inbegriffen).
 
 
-### Ergebnisse:<br>Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß des Spielsablaufs wie folgt festgelegt:
+### Ergebnisse:
+Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß des Spielsablaufs wie folgt festgelegt:
 * GM lädt Fragenset
 
 **Startphase:**<br>
