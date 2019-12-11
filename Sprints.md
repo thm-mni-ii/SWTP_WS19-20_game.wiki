@@ -76,7 +76,7 @@ Punkteplanung: 13
 * Präsentation: Die Präsentation soll in der Woche vom 09 bis zum 15.12.19 stattfinden ( für die Präsentation ist aufgrund des von der Gruppe selbst zudefinierenden Umfangs nicht in der Punkteplanung mit inbegriffen).
 
 
-Ergebnisse:<br>Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß des Spielsablaufs wie folgt festgelegt:
+### Ergebnisse:<br>Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß des Spielsablaufs wie folgt festgelegt:
 * GM lädt Fragenset
 
 **Startphase:**<br>
@@ -126,4 +126,3 @@ Ergebnisse:<br>Die Funktionen für den GameManager und PlayerManager wurden zun�
 
 Beim zusammenfügen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalität anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden müssen, kam es zu einigen Problemen. Hier wäre es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
 
-* [Zwischenpräsentation](https://docs.google.com/presentation/d/1pGhjZJW-y-MQhlmrTfamYtZpv3WuyLLJ_nhY4RScxP0/edit#slide=id.p)
