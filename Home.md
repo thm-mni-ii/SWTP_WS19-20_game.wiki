@@ -1,7 +1,7 @@
 ## Table of Contents:
 * ### Home
 * ### [[Sprints|Sprints]]
-* ### [[Pflichtenheft|Pflichtenheft]]
+* ### [[Sprint Backlog|Sprint Backlog]]
 * ### [[Dokumentation|Dokumentation]]
 
 ## Spielprinzip kurz zusammengefasst:
