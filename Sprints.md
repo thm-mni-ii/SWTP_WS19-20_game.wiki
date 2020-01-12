@@ -127,3 +127,4 @@ Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß d
 
 Beim zusammenfügen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalität anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden müssen, kam es zu einigen Problemen. Hier wäre es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
 
+## 5. Sprint
