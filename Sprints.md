@@ -145,5 +145,9 @@ Die Singleplayer Betaversion ist für Windows und Linux absofort als Release ver
 **Moodboard Version 1**:<br>
 ![](images/20200113_Dixit_Moodboard.png)
 
+**Integration von Firebase:**<br>
+Es wurde eine auf Firebase basierte Datenbank angelegt. Diese beinhaltet zum Zeitpunkt des Sprintendes ein QuestionSet mit fünf verschiedenen Fragen sowie einige User, die derzeit jedoch noch keine Verwendung finden.
+Zum Auslesen der Datenbank wird der [Rest Client for Unity](https://github.com/proyecto26/RestClient) verwendet. Damit wird ein GET-Request an die Datenbank geschickt, die das gewünschte QuestionSet als JSON-Datei zurückgibt. Im Programm wird dieses dann weiterverwendet.
+
 ## 6. Sprint(14.01.20 - 28.01.20):
 
