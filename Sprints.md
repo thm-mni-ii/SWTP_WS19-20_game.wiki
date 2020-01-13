@@ -127,4 +127,12 @@ Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß d
 
 Beim zusammenfügen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalität anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden müssen, kam es zu einigen Problemen. Hier wäre es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
 
-## 5. Sprint
+## 5. Sprint(10.12.19 - 14.01.20)
+
+* Erstellung einer Singleplayer Betaversion des Spiels<br>
+Punkteplanung: 20
+* Einbinden der Netzwerkkomponenten mit Mirror.<br>
+Punkteplanung: 20
+* Einbinden von Firebase:
+Punkteplanung: 8
+
