@@ -53,7 +53,7 @@ Innerhalb des Projekts werden 3 verschiedene Branch Arten verwendet:
 Auf dem Master Branch soll sich, sofern schon vorhanden, immer eine funktionsfähige Version des Spiels befinden. 
 Für das Bearbeiten von Issues wird ausgehend vom Issue ein neuer Branch erstellt. Auf diesem Branch wird dann das jeweilige Issue bearbeitet. Issues werden mit dem Masterbranch nur mittels pull-request gemergt.
 
-## Motivation:<br>Braucht man nun dieses Lernspiel oder generell Lernspiele?<br>
+## Motivation:<br>
 
 ### Lernverhalten von Studierenden:<br>
 Laut einer Studie bei der 600 Studierende aus 29 verschiedenen Bachelorstudiengängen befragt wurden. Daraus ergab sich, dass sich die Studierenden sich pro Woche nur 24 Stunden ihrem Studium widmen. Bei 30 cp die pro Semester für die Regelstudienzeit angesetzt sind würden sich hierbei aber 40 Stunden ergeben. Hier herrscht eine Diskrepanz zwischen dem was sein sollte und dem was Realität ist.<br>Natürlich gibt es teilweise gute Gründe, warum Studierende weniger Zeit als 40 Stunden pro Woche für das Lernen finden. Seien es Nebenjobs um sich das Studium zu finanzieren (eventuell sogar mit Fachbezug, was ja auch einen positiven Lerneffekt hat) und Krankheitsbedingte Ausfälle.<br>Doch häufig stehen hier auch Dinge wie die Motivation des Einzelnen, der fehlende Spaß am Lernen oder soziale Isolation  im Vordergrund. Weiterhin gibt es teilweise attraktivere Alternativen zum Lernen, wie sich mit Freunden treffen, Spiele spielen oder andere Aufgaben erledigen (Stichwort Prokrastination). Dies sind nur einige Beispiele, aber es lässt sich hier ein Trend erkennen.<br>Die Studierenden lernen nicht genug oder schieben das Lernen Monate lang vor sich her.
