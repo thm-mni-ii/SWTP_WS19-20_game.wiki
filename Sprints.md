@@ -138,6 +138,6 @@ Punkteplanung: 8
 
 ### Ergebnisse:
 
-* Singleplayer Betaversion:
+**Singleplayer Betaversion:**<br>
 Die Singleplayer Betaversion ist für Windows und Linux absofort als Release verfügbar (Stand 13.01.2020). Hierbei wird ein vorgefertigtes Fragenset mit 5 Fragen aus einer JSON Datei geladen und dem Spieler vorgelegt. Nach Ablauf der 5 Fragen wird dem Spieler ein das Scoreboard ausgegeben. Da es sich um die Singleplayer Version handelt wurde zunächst nur der erste Timer zum Abgabe der flaschen Anwtort zum Testen der Funktionalität verwendet. Beim builden des Spiels traten einige Fehler auf die im Zusammenhang mit dem Json.Net Asset standen. Dieses erfordert nämlich, das man in Unity unter Project Settings->Player->Other Settings-> Configuration -> Api Compatability Level* das Projekt auf auf .NET 4.x einstellt.<br>Ein Problem welches nicht sofort ersichtlich ist.
 
