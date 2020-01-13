@@ -135,7 +135,8 @@ Punkteplanung: 20
 Punkteplanung: 20
 * Einbinden von Firebase:
 Punkteplanung: 8
-
+* Moodboard<br>
+(Kam während der Zwischenpräsentation auf, deswegen nicht in der Punkteplanung berücksichtigt).
 ### Ergebnisse:
 
 **Singleplayer Betaversion:**<br>
