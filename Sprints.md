@@ -16,14 +16,26 @@ Ziele:
 
 * Recherche zu Netzwerk Assets:<br>
 Unter Absprache mit dem Framework Team wird Mirror als Netzwerk Asset verwendet.
-Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.
-Mirror die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
+Zunächst kam noch DarkRift2 in als Netzwerk Asset in Betracht, dieses wurde allerdings unteranderem aufgrund dessen ausgeschlossen, das es mit der aktuellen Version Probleme gab.<br>
+Mirror: Die Transportschicht lässt sich unter Mirror laut Dokumentation flexibel austauschen( Telepathie wird hier für TCP verwendet).<br> Besonders für Multiroom Anwendungen soll Mirror gut geeignet sein.
+* Git-Workflow:<br>
+  1.Repository geclonen:<br>
+  ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```
+  2.Nach updates suchen:<br>
+  ```git pull```<br>
+  3.Issue-Branch erstellen und auf diesen wechseln:<br>
+  ```git checkout -b issue-branch```<br>
+  4.Auf Issue-Branch veränderungen adden, commiten und pushen:<br>
+  ```git add *```<br>
+  ```git commit -m "small changes"```<br>
+  ```git push```<br>
+  5.pull request zum Master Branch im Browser erstellen
 ## 2. Sprint(29.10.19 - 12.11.19):
 Ziele:
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkteplanung: 3
 
-* Erstellung eines Pflichtenhefts anhand des SWTP GoogleDocs.<br>
+* Erstellung eines Sprint Backlogs anhand des SWTP GoogleDocs.<br>
 Punkteplanung: 13
 
 * Erstellung eines Domänen Diagramms unter besonderer Beachtung, welche Daten überdas Netzwerk transportiert werden müssen. <br>
@@ -37,7 +49,7 @@ Punkteplanung: 8
 
 
 ### Ergebnisse:
-* [Pflichtenheft & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Pflichtenheft)
+* [Sprint Backlog & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Sprint-Backlog)
 * Datenbankanforderungen: Die ersten Anforderungen an die Datenbank halten sich recht überschaubar.<br> Es werden Fragensätze im JSON Format benötigt. Weiterhin wird ein Player Objekt benötigt, welches eine Umsetzung des Players aus dem UML Diagramm des Pflichtenheftes darstellt.
 ## 3. Sprint(12.11.19 - 26.11.19):
 
@@ -62,4 +74,72 @@ Punkteplanung: 20
 * Erstellung des Playermanagers: Der Playermanager ist unteranderem für die Spielerverwaltung zuständig.<br>
 Punkteplanung: 13
 * Präsentation: Die Präsentation soll in der Woche vom 09 bis zum 15.12.19 stattfinden ( für die Präsentation ist aufgrund des von der Gruppe selbst zudefinierenden Umfangs nicht in der Punkteplanung mit inbegriffen).
+
+
+### Ergebnisse:
+Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß des Spielsablaufs wie folgt festgelegt:
+* GM lädt Fragenset
+
+**Startphase:**<br>
+* GM lädt Frage und schickt sie an PM
+  * void NextQuestion()
+  * pm.BroadcastQuestion()
+* PM verteilt Frage an Player
+  * void BroadcastQuestion(Question question, float time)
+* Spieler antworten
+  * pm.RegisterAnswer(Card answer)
+  * wenn timer = 0: Antwort = Input auf Karte
+* PM leitet Antworten an GM weiter
+  * wenn alle Spieler geantwortet haben oder timer = 0
+  * gm.HandleAnswers(Card answer)
+* GM speichert Antworten mit PID
+  * void HandleAnswers(Card answer)
+* Bei Ablauf des Timers oder vollzähliger Antworten:
+  * Timer = 0
+  * Nächste Phase
+ 
+**Antwortphase:**
+ 
+* GM verteilt über PM alle Antworten
+  * pm.BroadcastAnswers(List<Card> answers)
+* Antworten werden lokal dargestellt
+  * player.ShowAnswers(List<Card> answers)
+
+* Spieler stimmen ab ob Karten gleichwertig sind:
+  * pm.RegisterEqualVote(List<Card> vote);
+* PM leitet votes an GM weiter:
+  * gm.RegisterEqualVotes(List<Card> votes);
+* Spieler voten
+  * pm.RegisterVote(Player player, Card answer)
+* PM leitet Playervotes an GM weiter
+  * gm.RegisterVotes(List<Card> answers)
+
+
+**Punktephase:**<br>
+* GM verteilt abhängig von Votes Punkte
+  * void GiveOutPoints()
+* GM schickt neues Scoreboard an PM
+  * pm.BroadcastScores(List<Player> players)
+* GM checkt, ob Frage(n) übrig, GM checkt, ob Rundenanzahl erreicht
+  * löscht Frage aus dem Set
+  * löscht Frage aus dem Set
+  * void RoundEnd()
+
+Beim zusammenfügen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalität anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden müssen, kam es zu einigen Problemen. Hier wäre es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
+
+## 5. Sprint(10.12.19 - 14.01.20):
+
+* Erstellung einer Singleplayer Betaversion des Spiels<br>
+Punkteplanung: 20
+* Einbinden der Netzwerkkomponenten mit Mirror.<br>
+Punkteplanung: 20
+* Einbinden von Firebase:
+Punkteplanung: 8
+
+### Ergebnisse:
+
+**Singleplayer Betaversion:**<br>
+Die Singleplayer Betaversion ist für Windows und Linux absofort als Release verfügbar (Stand 13.01.2020). Hierbei wird ein vorgefertigtes Fragenset mit 5 Fragen aus einer JSON Datei geladen und dem Spieler vorgelegt. Nach Ablauf der 5 Fragen wird dem Spieler ein das Scoreboard ausgegeben. Da es sich um die Singleplayer Version handelt wurde zunächst nur der erste Timer zum Abgabe der flaschen Anwtort zum Testen der Funktionalität verwendet. Beim builden des Spiels traten einige Fehler auf die im Zusammenhang mit dem Json.Net Asset standen. Dieses erfordert nämlich, das man in Unity unter Project Settings->Player->Other Settings-> Configuration -> Api Compatability Level* das Projekt auf .NET 4.x einstellt.<br>Ein Problem welches nicht sofort ersichtlich ist.
+
+## 6. Sprint(14.01.20 - 28.01.20):
 

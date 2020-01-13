@@ -145,8 +145,7 @@ Der User-Client soll aktuell sein um zu spielen. Die Server für das Lern-MMO so
 
 ## 3. Produktübersicht:
 
-
-
+![](images/SWTP_UML.png)
 
 
 
