@@ -151,11 +151,11 @@ Zum Auslesen der Datenbank wird der [Rest Client for Unity](https://github.com/p
 
 ## 6. Sprint(14.01.20 - 11.02.20):
 
-* Synchronisation des Spiels(Client-Server):<br>
+* Synchronisation des Spiels(Client-Server)<br>
 Punkteplanung: 8
-* Spiel für 3-5 Spieler anpassen:<br>
+* Spiel für 3-5 Spieler anpassen<br>
 Punkteplanung: 8
-* Unterfunktionen für den Mehrspielermodus anpassen/hinzufügen (z.B Timer in Voting+ Answerphase):<br>
+* Unterfunktionen für den Mehrspielermodus anpassen/hinzufügen (z.B Timer in Voting+ Answerphase)<br>
 Punkteplanung: 5
-* Visuelle Hervorhebung und verschönern des Spiels:<br>
+* Visuelle Hervorhebung und verschönern des Spiels<br>
 Punkteplanung: 5
