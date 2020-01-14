@@ -1,6 +1,6 @@
 ## 1. Sprint(15.10.19 - 29.10.19):
 Der erste Sprint verläuft noch ohne Punkteplanung.<br>
-Ziele:
+###Ziele:<br>
 * Wiki erstellen.
 * Kanban-Board einrichten.
 * Recherche zu Netzwerk Assets.
@@ -31,7 +31,7 @@ Mirror: Die Transportschicht lässt sich unter Mirror laut Dokumentation flexibe
   ```git push```<br>
   5.pull request zum Master Branch im Browser erstellen
 ## 2. Sprint(29.10.19 - 12.11.19):
-Ziele:
+###Ziele:<br>
 * Finden passender Assets für das Spiel. Sollten in angemessener Zeit keine Assets zu finden sein, sollten vorläufig Platzhalter Assets verwendet werden.<br>
 Punkteplanung: 3
 
@@ -52,8 +52,7 @@ Punkteplanung: 8
 * [Sprint Backlog & UML Diagramm](https://github.com/thm-mni-ii/SWTP_WS19-20_game/wiki/Sprint-Backlog)
 * Datenbankanforderungen: Die ersten Anforderungen an die Datenbank halten sich recht überschaubar.<br> Es werden Fragensätze im JSON Format benötigt. Weiterhin wird ein Player Objekt benötigt, welches eine Umsetzung des Players aus dem UML Diagramm des Pflichtenheftes darstellt.
 ## 3. Sprint(12.11.19 - 26.11.19):<br>
-Ziele:<br>
-
+###Ziele:<br>
 * Erstellung des HUD für das Spiel: Dieses beinhaltet unteranderem den Score der Spieler, einen Timer, die gestellte Frage und die Spielernamen.<br>
 Punkteplanung: 8
 
@@ -70,7 +69,7 @@ Punkteplanung: 8
   * QuestionSet-Klasse: Der Klasse wurden die im URL Diagramm vorgegebenen Felder zugewiesen. Weiterhin wurden Getter/Setter, eine Methode zum Mischen der Karten innerhalb des Sets, eine Methode zum löschen einer Karte aus dem Set und Methoden zum serialisieren/deserializieren von Karten hinzugefügt. 
   * Anmerkungen: Die Methoden zum Serialiseren/Deserialisieren sind noch nicht endgültig. Diese verwenden momentan noch einen genauen Pfad zu einer JSON Datei. Später solle diese in Verbindung mit Mirror genutzt werden.
 ## 4. Sprint(26.11.19 - 10.12.19):<br>
-Ziele:<br>
+###Ziele:<br>
 * Erstellung eines Gamemanagers: Dieser ist unter anderem verantwortlich für den Start des Spiels.<br>
 Punkteplanung: 20
 * Erstellung des Playermanagers: Der Playermanager ist unteranderem für die Spielerverwaltung zuständig.<br>
@@ -130,7 +129,7 @@ Die Funktionen für den GameManager und PlayerManager wurden zunächst gemäß d
 Beim zusammenfügen der einzelnen Branches, traten jedoch einige Probleme auf, was die Funktionalität anbelangt.<br>Dadurch das jeder auf seinem eigenen Branch kleine Eigenheiten hatte, vorallem was die Klassen betrifft die Serialisiert werden müssen, kam es zu einigen Problemen. Hier wäre es eventuell besser gewesen, PlayerManager und GameManager in kleineren Abschnitten vorher schon zu mergen und zu testen.
 
 ## 5. Sprint(10.12.19 - 14.01.20):<br>
-Ziele:<br>
+###Ziele:<br>
 
 * Erstellung einer Singleplayer Betaversion des Spiels<br>
 Punkteplanung: 20
@@ -153,7 +152,7 @@ Es wurde eine auf Firebase basierende Datenbank angelegt. Diese beinhaltet zum Z
 Zum Auslesen der Datenbank wird der [Rest Client for Unity](https://github.com/proyecto26/RestClient) verwendet. Damit wird ein GET-Request an die Datenbank geschickt, die das gewünschte QuestionSet als JSON-Datei zurückgibt. Im Programm wird dieses dann weiterverwendet.
 
 ## 6. Sprint(14.01.20 - 11.02.20):<br>
-Ziele:<br>
+###Ziele:<br>
 
 * Synchronisation des Spiels(Client-Server)<br>
 Punkteplanung: 8
