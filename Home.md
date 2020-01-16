@@ -71,7 +71,7 @@ Alle diese Lernarten lassen sich in die folgenden Kategorien bzw. eien Mischung 
 ### Spielerisches Lernen:<br>
 
 Schwieriger einzuordnen ist allerdings das spielerische Lernen. Es ist eine Mischform aus Sehen, Praktizieren und teilweise auch Schreiben. Das spielerische Lernen ist eng verbunden mit dem handlungsorientierten Lernen. Es werden hierbei Methodne und Werkzeuge verwendet, die Kenntnisse und Wissen wiederholbar auf eine ungezwungene Art und Weise vermitteln. Besonders multimediale Spiele treten hier besonders inden Vordergrund, da bei diesen verschwiedene Wahrnehmungskanäle angesprochen werden, was die Fähigkeit zur Wissensaufnahme verbessern kann. Der Spaß beim Spielen macht das Lernen letztendlich befriedigender, was sich auch auf die Effizienz und die Wirksamkeit des Lernens positiv auswirkt. 
-Aus genau diesem sind Lernspiele und auch dieses Lernspiel sinvoll. 
+Aus genau diesem sind Lernspiele und auch dieses Lernspiel sinnvoll. 
 
 
 
