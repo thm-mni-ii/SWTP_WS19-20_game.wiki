@@ -16,13 +16,13 @@ Der Player besitzt ein Player Script und eine NetworkIdentity Script.
 Beim CardObject Prefab handelt es sich um die Karte die der Player selbst in der Startphase mit Text versehen kann.<br> Es wird am Anfang einer jeden Runde (mit Ausnahme der Ersten) neu instanziert und am Ende der Startphase zerstört.<br>Das Prefab enthält ein CardScript Script und eine NetworkIdentity Script.
 ### AnswerCards:
 Beim AnswerCards Prefab handelt es sich um die Karten, mit denen der Player außerhalb des Startphase interagiert.<br>
-Sie werden zubeginn der Votingphase instanziiert und mit nach dem Ende der Antwortphase zerstört, außer wenn das Spiel zuende ist.<br>Das Prefab enthält ein CardScript Script und eine NetworkIdentity Script.<br>
+Sie werden zubeginn der Votingphase instanziiert und mit nach dem Ende der Antwortphase zerstört, außer wenn das Spiel zuende ist.<br>AnswerCards enthält das CardSelectBorder Prefab, welches je nach dem ob eine Karte ausgewählt ist oder nicht aktiv oder inaktiv gesetzt wird.<br>Das Prefab enthält ein CardScript Script und eine NetworkIdentity Script.<br>
 ### Evensystem:
 Beim Eventsystem handelt es sich um ein Unity vorgefertigtes Prefab, welchem lediglich ein NetworkIdentity Script zugefügt wurde.<br>
 ### HUDCanvas:
-Das HUDCanvas ist die graphische Oberfläche, mit denen der Player nicht direkt interagieren kann. Es beinhaltet die Darstellung der Spielernamen im NamesUI, die Darstellung des Timer im TimerUI, die Darstellung der Scores im ScoresUI, die Darstellung der Frage im QuestionUI und die Darstellung um welche Phase es sich handelt im PhaseUI.<br>Das Prefab benötigt ein NetworkIdentity Script.
+Das HUDCanvas ist die graphische Oberfläche, mit der der Player nicht direkt interagieren kann. Es beinhaltet die Darstellung der Spielernamen im NamesUI, die Darstellung des Timer im TimerUI, die Darstellung der Scores im ScoresUI, die Darstellung der Frage im QuestionUI und die Darstellung um welche Phase es sich handelt im PhaseUI.<br>Das Prefab benötigt ein NetworkIdentity Script.
 ### Menu:
-
+Beim Menu handelt es sich um die graphische Oberfläche, mit der der Player direkt interagieren kann.<br>Das Menu enthält ein MenuOverlay und einen Button zum Öffnen des MenuOverlays. Innerhalb des MenuOverlays gibt es verschiedene Buttons zum schließen des Menüs, der Anwendung und des Spiels.
+Das Prefab benötigt ein NetworkIdentity Script.
 ### Networkmanager:
-
-### CardSelectBorder:
+Beim NetworkManager handelt es sich um ein im Mirror Asset vorgefertigtes Prefab, welches der Netzwerk kommunikation dient.
