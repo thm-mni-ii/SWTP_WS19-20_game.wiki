@@ -9,7 +9,7 @@
 
 
 * ### [[Sprint Backlog|Sprint Backlog]]
-* ### [[Dokumentation|Dokumentation]]
+* ### [[Dokumentation|https://thm-mni-ii.github.io/SWTP_WS19-20_game/index.html]]
 * ### [[Präsentationen|Präsentationen]]
 
 ## Das Spielprinzip kurz zusammengefasst:
