@@ -1,6 +1,13 @@
 ## Table of Contents:
 * ### Home
-* ### [[Sprints|Sprints]]
+* ### [[Sprint 1|1. Sprint]]
+* ### [[Sprint 2|2. Sprint]]
+* ### [[Sprint 3|3. Sprint]]
+* ### [[Sprint 4|4. Sprint]]
+* ### [[Sprint 5|5. Sprint]]
+* ### [[Sprint 6|6. Sprint]]
+
+
 * ### [[Sprint Backlog|Sprint Backlog]]
 * ### [[Dokumentation|Dokumentation]]
 * ### [[Präsentationen|Präsentationen]]
