@@ -7,7 +7,7 @@ Auf dem Master Branch soll sich, sofern schon vorhanden, immer eine funktionsfä
 Für das Bearbeiten von Issues wird ausgehend vom Issue ein neuer Branch erstellt. Auf diesem Branch wird dann das jeweilige Issue bearbeitet. Issues werden mit dem Masterbranch nur mittels pull-request gemergt.
 
 
-Git-Workflow:<br>
+## Git-Workflow:<br>
   1.Repository clonen:<br>
   ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```
   2.Nach Updates suchen:<br>
