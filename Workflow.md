@@ -9,7 +9,7 @@ Für das Bearbeiten von Issues wird ausgehend vom Issue ein neuer Branch erstell
 
 ## Git-Workflow:<br>
   1.Repository clonen:<br>
-  ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```
+  ```https://github.com/thm-mni-ii/SWTP_WS19-20_game.git```<br>
   2.Nach Updates suchen:<br>
   ```git pull```<br>
   3.Issue-Branch erstellen und auf diesen wechseln:<br>
