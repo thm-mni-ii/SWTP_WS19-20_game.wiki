@@ -1,5 +1,5 @@
 ## Unity & Git:
-Bei der Verwendung von Git und Unity können einige Probleme auftreten, unteranderem spezifische Merge Conflicts oder fehlende Szenen. Um diesen Problemen aus dem Weg zugehen, bieten es sich an : 
+Bei der Verwendung von Git und Unity können einige Probleme auftreten, unter Anderem spezifische Merge Conflicts oder fehlende Szenen. Um diesen Problemen aus dem Weg zugehen, bieten es sich an: 
 
 * Ein unityspezifisches **.gitignore** file zu erstellen.
 * Die Speicherung von Unity Dateien von binär auf textbasiert umzustellen.
