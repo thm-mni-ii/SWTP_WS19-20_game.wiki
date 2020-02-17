@@ -21,8 +21,11 @@ Sie werden zubeginn der Votingphase instanziiert und mit nach dem Ende der Antwo
 Beim Eventsystem handelt es sich um ein Unity vorgefertigtes Prefab, welchem lediglich ein NetworkIdentity Script zugefügt wurde.<br>
 ### HUDCanvas:
 Das HUDCanvas ist die graphische Oberfläche, mit der der Player nicht direkt interagieren kann. Es beinhaltet die Darstellung der Spielernamen im NamesUI, die Darstellung des Timer im TimerUI, die Darstellung der Scores im ScoresUI, die Darstellung der Frage im QuestionUI und die Darstellung um welche Phase es sich handelt im PhaseUI.<br>Das Prefab benötigt ein NetworkIdentity Script.
-### Menu:
-Beim Menu handelt es sich um die graphische Oberfläche, mit der der Player direkt interagieren kann.<br>Das Menu enthält ein MenuOverlay und einen Button zum Öffnen des MenuOverlays. Innerhalb des MenuOverlays gibt es verschiedene Buttons zum schließen des Menüs, der Anwendung und des Spiels.
+### Menu(altes, wird in der aktuellen Version nicht verwendet):
+Beim Menu handelt es sich um die graphische Oberfläche, mit der der Player direkt interagieren kann.<br>Das Menu enthält ein MenuOverlay und einen Button zum Öffnen des MenuOverlays. Innerhalb des MenuOverlays gibt es verschiedene Buttons zum schließen des Menüsund der Anwendung.
 Das Prefab benötigt ein NetworkIdentity Script.
 ### Networkmanager:
 Beim NetworkManager handelt es sich um ein im Mirror Asset vorgefertigtes Prefab, welches der Netzwerk kommunikation dient.
+
+## MenuChalkboard:
+Beim Menu handelt es sich um die graphische Oberfläche, mit der der Player direkt interagieren kann.<br>Das Menu enthält ein MenuOverlay und einen Button zum Öffnen des MenuOverlays. Innerhalb des MenuOverlays gibt es verschiedene Buttons zum schließen des Menüsund der Anwendung. <br>Weiterhin hat es ein im Vergleich zum Menu aufpoliertes Design.
