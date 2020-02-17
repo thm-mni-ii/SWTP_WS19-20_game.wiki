@@ -8,6 +8,7 @@ Der GameManger besitzt ein GameManager Script.<br>Über ihn wird der Spielmodus 
  
 ### PlayerManager:
 Der PlayerManager ist die Schnittstelle zwischen Player und GameManager.<br>Er verwaltet die Spieler und die leitet Anfragen zwischen Player und GameManager weiter.<br>Der PlayerManager besitzt eine PlayerManager Script und ein NetworkIdentity Script.<br>
+
 ### Player:
 Der Player ist für das Spawnen der Karten und die Kommunikation mit dem PlayerManager zuständig.<br>
 Der Player besitzt ein AnswerCards und ein CardObject Prefab.
