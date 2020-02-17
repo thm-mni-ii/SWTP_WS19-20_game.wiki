@@ -18,7 +18,7 @@ Die erste Frage wird an alle Spieler verteilt und angezeigt.<br>Nun müssen alle
 Die gesammelten Karten werden nun an alle Spieler ausgeteilt und aufgedeckt.<br>Die Votingphase zielt darauf ab, die Spieler zu bestrafen, die sich nicht an das Spielprinzip halten.<br>Werden 2 Karten aufgedeckt, die beide als richtige Antwort gelten können, können die Spieler durch das Votingsystem für die Gleichwertigkeit dieser Karten stimmen.<br>Der Spieler, dem die gleichwertige Karte zugeordnet wird, kann infolge dessen in der aktuellen Runde keine Punkte erspielen.<br> Karten die ausgewählt sind, werden farblich umrandet.
 
 ### Antwortphase: 
-In dieser Phase tippen die Spieler auf die ihrer Meinung nach richtige Antwort.<br>Bei einem richtigen Tipp bekommt der jeweilige Spieler Punkte.<br>Bei einem falschen Antwort bekommt der Spieler Punkte, auf dessen Karte getippt wurde.<br> Die ausgewählte Karte wird farblich markiert.<br>Am Ende der Phase wird die Karte mit der richtgen Antwort grün Markiert.
+In dieser Phase tippen die Spieler auf die ihrer Meinung nach richtige Antwort.<br>Bei einem richtigen Tipp bekommt der jeweilige Spieler Punkte.<br>Bei einem falschen Antwort bekommt der Spieler Punkte, auf dessen Karte getippt wurde.<br> Die ausgewählte Karte wird farblich markiert.<br>Am Ende der Phase wird die Karte mit der richtgen Antwort grün markiert.
 
 ### Endphase / Neue Runde: 
 Abhängig davon, ob noch zu spielende Runden verbleiben bzw. der Fragensatz bereits durchgespielt ist, tritt nun die Endphase oder die neue Runde ein.<br>
