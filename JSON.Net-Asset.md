@@ -1,0 +1,1 @@
+Zur Serialisierung haben wir uns für das mitlerweile kostenlos zur Verfügungstehende JSON.Net Asset entschieden.<br>Bei diesem Asset ist darauf zu achten in Unity die .Net Version auf 4.x umzustellen und regelmäßig zu überprüfen(insofern mit git gearbietet wird).<br>Wir haben uns für dieses Packet entschieden, da es mehrfach empfohlen wurde und wir als Datenbankfirebase nutzen.
