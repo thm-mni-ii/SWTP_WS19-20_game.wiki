@@ -1,9 +1,9 @@
-Hier sieht man das Mockup wie wir uns Spiel und Verlauf zu beginn des Projekts vorgestellt haben.<br>
+### Hier sieht man das Mockup wie wir uns Spiel und Verlauf zu beginn des Projekts vorgestellt haben.<br>
 **Startphase:**<br>
 ![](images/Mockup1.png)
 **Voting und Answerphase**<br>
 ![](images/Mockup2.png)
-**Answerphase und neue Rnde
+**Answerphase und neue Runde**
 ![](images/Mockup3.png)
 
 
