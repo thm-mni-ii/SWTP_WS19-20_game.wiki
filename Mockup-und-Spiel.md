@@ -6,7 +6,7 @@ Hier sieht man das Mockup wie wir uns Spiel und Verlauf zu beginn des Projekts v
 
 
 ![](images/Phase1.gif)
-![]()
-![]()
-![]()
-![]()
+![](images/Phase2.gif)
+![](images/Phase 3.gif)
+![](images/scoreboard.png)
+![](images/menu.png)
