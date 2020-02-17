@@ -1,19 +1,19 @@
 ### Hier sieht man das Mockup wie wir uns Spiel und Verlauf zu beginn des Projekts vorgestellt haben.<br>
 **Startphase:**<br>
-![](images/Mockup1.png)
+![](images/Mockup1.png)<br>
 **Voting und Answerphase**<br>
-![](images/Mockup2.png)
+![](images/Mockup2.png)<br>
 **Answerphase und neue Runde**
 ![](images/Mockup3.png)
 
 
 **Startphase:**<br>
-![](images/Phase1.gif)
+![](images/Phase1.gif)<br>
 **Votingphase:**<br>
-![](images/Phase2.gif)
+![](images/Phase2.gif)<br>
 **Answerphase**<br>
-![](images/Phase3.gif)
+![](images/Phase3.gif)<br>
 **Roundend Scoreboard**<br>
-![](images/scoreboard.png)
+![](images/scoreboard.png)<br>
 **Menu**<br>
-![](images/menu.png)
+![](images/menu.png)<br>
