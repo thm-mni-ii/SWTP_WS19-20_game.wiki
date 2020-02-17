@@ -3,7 +3,7 @@
 ![](images/Mockup1.png)<br>
 **Voting und Answerphase**<br>
 ![](images/Mockup2.png)<br>
-**Answerphase und neue Runde**
+**Answerphase und neue Runde**<br>
 ![](images/Mockup3.png)
 
 
