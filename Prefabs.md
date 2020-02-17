@@ -28,5 +28,5 @@ Das Prefab benötigt ein NetworkIdentity Script.
 ### Networkmanager:
 Beim NetworkManager handelt es sich um ein im Mirror Asset vorgefertigtes Prefab, welches der Netzwerk kommunikation dient.
 
-## MenuChalkboard:
+### MenuChalkboard:
 Beim Menu handelt es sich um die graphische Oberfläche, mit der der Player direkt interagieren kann.<br>Das Menu enthält ein MenuOverlay und einen Button zum Öffnen des MenuOverlays. Innerhalb des MenuOverlays gibt es verschiedene Buttons zum schließen des Menüsund der Anwendung. <br>Weiterhin hat es ein im Vergleich zum Menu aufpoliertes Design.
